@@ -1,0 +1,92 @@
+@import url("./tokens.css");
+@import url("./base.css");
+:root { --font-display: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif; --font-body: var(--font-display); --tracking-display: 0; }
+body { font-size: 1.125rem; line-height: 1.6; }
+main { display: block; max-width: 560px; margin-inline: auto; padding: 14px 14px 40px; }
+h1 { font-size: 1.35rem; line-height: 1.4; max-width: none; }
+h2 { font-size: 1.3rem; line-height: 1.4; max-width: none; }
+h3 { font-size: 1.1rem; }
+a { text-decoration: none; }
+.top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.top h1 { flex: 1; min-width: 0; font-size: 1.15rem; }
+.back { flex: none; min-height: 48px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 12px; background: var(--color-paper-3); font-weight: 600; }
+.hello { text-align: center; margin: 10px 0 20px; }
+.hello p { color: var(--color-muted); }
+button, .btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; padding: 8px 16px; border: 1px solid var(--color-rule); border-radius: 14px; background: var(--glint); color: var(--color-ink); font: inherit; font-weight: 600; text-align: center; cursor: pointer; }
+.btn { width: 100%; margin-top: 12px; }
+.go, .btn.go { background: var(--color-accent); border-color: var(--color-accent-deep); color: var(--color-accent-ink); }
+button:disabled { opacity: .45; }
+.row { display: flex; gap: 10px; margin-top: 12px; }
+.row > * { flex: 1; }
+.tile { display: flex; align-items: center; gap: 14px; min-height: 84px; margin-bottom: 12px; padding: 12px 16px; border: 1px solid var(--color-rule); border-radius: 18px; background: var(--glint); }
+.tile:active, button:active { transform: translateY(2px); }
+.tile > span:last-child { flex: 1; min-width: 0; }
+.tile b { display: block; font-size: 1.15rem; line-height: 1.4; }
+.tile small { display: block; color: var(--color-muted); font-size: .95rem; }
+.ic { flex: none; font-size: 2rem; width: 56px; text-align: center; }
+.thumb { width: 52px; height: 52px; object-fit: contain; }
+.card { margin-top: 12px; padding: 16px; border: 1px solid var(--color-rule); border-radius: 18px; background: var(--glint); }
+.center { text-align: center; }
+.block { display: block; margin-top: 20px; min-height: 44px; }
+.hint { color: var(--color-muted); font-size: .95rem; margin-top: 10px; }
+.count { color: var(--color-muted); margin-bottom: 4px; }
+.bar { height: 8px; margin-top: 6px; overflow: hidden; border-radius: 9px; background: var(--color-paper-3); }
+.bar i { display: block; height: 100%; background: var(--color-accent); }
+.pic { max-width: 100%; max-height: 190px; margin: 0 auto 12px; }
+.stm { font-size: 1.3rem; line-height: 1.5; }
+.mean { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: var(--color-paper-2); }
+.vf { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.vf button { flex-direction: column; gap: 0; min-height: 86px; font-size: 1.1rem; }
+.vf b { font-size: 1.5rem; }
+.vf button[aria-pressed=true] { border: 3px solid var(--color-accent); background: var(--color-accent-soft); }
+.vf button.was-right, .vf button.was-wrong { opacity: 1; border-width: 3px; }
+.vf button.was-right { border-color: var(--color-success); }
+.vf button.was-wrong { border-color: var(--color-error); }
+.result { margin-top: 12px; padding: 14px; border: 2px solid; border-radius: 16px; text-align: center; }
+.result.ok { border-color: var(--color-success); color: var(--color-success); }
+.result.no { border-color: var(--color-error); color: var(--color-error); }
+.ans { margin-top: 10px; font-weight: 600; }
+.figure { font-size: 2.6rem; font-weight: 700; line-height: 1.3; }
+.word { font-size: 2.2rem; font-weight: 700; }
+.meaning { font-size: 1.6rem; color: var(--color-accent-deep); margin-top: 8px; }
+#clock { font-weight: 700; font-size: 1.3rem; }
+.grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 14px; }
+.grid button { min-height: 46px; padding: 0; }
+.grid button.done { background: var(--color-accent-soft); }
+.grid button[aria-current] { border: 3px solid var(--color-ink); }
+ol, ul { padding-left: 1.3em; }
+summary { min-height: 48px; margin-top: 16px; font-weight: 600; cursor: pointer; }
+/* lesson player */
+.stage { min-height: 320px; margin-top: 8px; padding: 14px; border: 1px solid var(--color-rule); border-radius: 18px; background: var(--glint); }
+.stage h2 { margin-bottom: 10px; }
+.an { margin: 12px 0; animation: in .4s ease both; }
+@keyframes in { from { opacity: 0; transform: translateY(8px); } }
+.line { padding: 8px 12px; border: 1px solid var(--color-rule); border-radius: 12px; background: var(--color-paper); }
+.line.good { border-color: var(--color-success); }
+.line.bad { border-color: var(--color-error); }
+.line.warn { border-color: transparent; background: var(--p-wed); }
+.big { font-size: 2.4rem; font-weight: 700; text-align: center; }
+.big + div { color: var(--color-muted); text-align: center; }
+.signs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.signs figure { width: 130px; margin: 0; text-align: center; }
+.signs img { max-width: 120px; max-height: 110px; margin: 0 auto; }
+.chip { display: inline-block; padding: 6px 14px; border-radius: 99px; background: var(--color-paper-3); }
+.vs { display: grid; gap: 10px; }
+.vs > div { padding: 8px 12px; border-radius: 12px; }
+.vs .left { background: var(--color-paper-3); }
+.vs .right { background: var(--p-mon); }
+.flow { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.flow span { padding: 6px 12px; border: 2px solid var(--color-accent); border-radius: 12px; }
+.flow b { transform: rotate(90deg); }
+.road svg { width: 100%; max-height: 320px; margin: 0 auto; }
+.road3d canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; }
+.road-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.road-tools button { flex: 1; min-height: 44px; padding: 4px 8px; font-size: .9rem; }
+.road-tools [aria-pressed=true] { background: var(--color-accent-soft); }
+.cap { margin: 12px 0; }
+.dock { position: sticky; bottom: 0; padding: 8px 0; background: var(--color-paper); }
+.dock .row { margin-top: 8px; }
+.blink { animation: bl 1s steps(1) infinite; }
+@keyframes bl { 50% { opacity: .15; } }
+.grow { transform-origin: 184px 0; animation: gr .9s both; }
+@keyframes gr { from { transform: scaleX(0); } }
